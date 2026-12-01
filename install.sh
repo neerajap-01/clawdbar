@@ -50,6 +50,8 @@ wanted = [
     ("Notification", "permission_prompt", "waiting"),
     ("Stop", None, "done"),
     ("SessionEnd", None, "end"),
+    ("SubagentStart", None, "agent-start"),
+    ("SubagentStop", None, "agent-stop"),
 ]
 hooks = s.setdefault("hooks", {})
 for ev, matcher, st in wanted:
