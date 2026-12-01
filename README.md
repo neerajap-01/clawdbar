@@ -6,8 +6,6 @@ Works with Claude Code in **Terminal** and in the **Claude desktop app**.
 
 <img width="617" alt="clawdbar on a 13-inch Touch Bar while Claude works: the mascot hammering, 'Running a command (1m 6s · ↓ 2.7k)', a red stop button, and the four page buttons" src="docs/images/clawdbar-working.png" />
 
-> **Credits.** clawdbar is built on [Touchbar Claude](https://github.com/nokzon/touchbar-claude) by [Janelle Tan](https://github.com/nokzon) (the mascot, its animations and session tracking) and [Touchbar Claude+](https://github.com/SyedAliAsghar-512/touchbar-claude) by [@SyedAliAsghar-512](https://github.com/SyedAliAsghar-512) (the command bar, the Stats page and usage in the Claude app). Both are MIT licensed; see [License](#license).
-
 <br>
 
 ## What it does
